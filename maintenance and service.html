@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>Service</title>
+<style>
+body { background:#ffebee; font-family:Arial; }
+div { width:60%; margin:auto; padding:20px; }
+label { display:block; margin:10px 0; }
+</style>
+</head>
+
+<body>
+<h2 style="text-align:center;">Vehicle Maintenance / Service</h2>
+
+<div>
+<label>Vehicle No: <input type="text" id="vno"></label>
+<label>Service Type:
+<select id="stype">
+<option>General Service</option>
+<option>Oil Change</option>
+<option>Tyre Replacement</option>
+</select></label>
+
+<button onclick="service()">Submit</button>
+<p id="msg"></p>
+</div>
+
+<script>
+function service(){
+    if(vno.value){
+        msg.innerHTML = "Service Request Submitted!";
+    } else {
+        msg.innerHTML = "Enter Vehicle Number!";
+    }
+}
+</script>
+
+</body>
+</html>

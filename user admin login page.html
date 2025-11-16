@@ -1,0 +1,35 @@
+<html>
+<head>
+<title>Login</title>
+<style>
+body { background:#e8eaf6; font-family:Arial; text-align:center; }
+div { width:40%; margin:auto; padding:20px; }
+label { display:block; margin:10px 0; }
+</style>
+</head>
+
+<body>
+<h2>User / Admin Login</h2>
+
+<div>
+<label>User ID: <input type="text" id="uid"></label>
+<label>Password: <input type="password" id="pwd"></label>
+
+<button onclick="login()">Login</button>
+<p id="msg"></p>
+</div>
+
+<script>
+function login(){
+    if(uid.value === "admin" && pwd.value === "1234"){
+        msg.innerHTML = "Admin Login Successful";
+    } else if(uid.value && pwd.value){
+        msg.innerHTML = "User Login Successful";
+    } else {
+        msg.innerHTML = "Enter valid credentials!";
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<html>
+<head>
+<title>Vehicle Booking</title>
+<style>
+body { background:#f1f8e9; font-family:Arial; }
+div { width:60%; margin:auto; padding:20px; }
+label { display:block; margin:10px 0; }
+</style>
+</head>
+
+<body>
+
+<h2 style="text-align:center;">Vehicle Booking / Allocation</h2>
+
+<div>
+<label>Customer Name: <input type="text" id="cname"></label>
+<label>Vehicle Number: <input type="text" id="vnum"></label>
+<label>Booking Date: <input type="date" id="date"></label>
+
+<button onclick="book()">Book Vehicle</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function book(){
+    if(cname.value && vnum.value && date.value){
+        msg.innerHTML = "Vehicle Booked Successfully!";
+    } else {
+        msg.innerHTML = "Enter all details!";
+    }
+}
+</script>
+
+</body>
+</html>

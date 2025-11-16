@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>Vehicle Registration</title>
+<style>
+body { background:#fff3e0; font-family:Arial; }
+div { width:60%; margin:auto; padding:20px; }
+label { display:block; margin:10px 0; }
+</style>
+</head>
+
+<body>
+<h2 style="text-align:center;">Register a New Vehicle</h2>
+
+<div>
+<label>Owner Name: <input type="text" id="owner"></label>
+<label>Vehicle Number: <input type="text" id="vnum"></label>
+<label>Model: <input type="text" id="model"></label>
+<button onclick="reg()">Register</button>
+
+<p id="msg"></p>
+</div>
+
+<script>
+function reg() {
+    if(owner.value && vnum.value && model.value){
+        msg.innerHTML = "Vehicle Registered Successfully!";
+    } else {
+        msg.innerHTML = "Please fill all fields!";
+    }
+}
+</script>
+
+</body>
+</html>
